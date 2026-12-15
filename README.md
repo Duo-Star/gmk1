@@ -1,16 +1,50 @@
 # GeoMKY（GMK1）- Lua
 
-创作于 2024 年，我对圆锥曲线开始着迷，同时很向往 **纪念碑谷** 的乌托邦
+> 基于 Androlua 的移动端几何工具：`交互式几何作图` · `几何命题验证` · `编程绘图与动画`
+
+创作于 2024 年，我对**经典几何**以及**圆锥曲线**开始着迷，同时很向往 **[纪念碑谷](https://zh.wikipedia.org/wiki/%E7%BA%AA%E5%BF%B5%E7%A2%91%E8%B0%B7_(%E6%B8%B8%E6%88%8F))** 的乌托邦
+
+<div style="display: flex; align-items: center; gap: 16px;">
+  <img src="media/monument-valley-video-1ghtm.jpg" alt="纪念碑谷" width="120">
+  <div>
+    <h3>纪念碑谷</h3>
+    <p>神奇建筑与奇妙几何体相结合，配合神秘与清新的画面和宁静悠远的音乐，组建了一座奇幻的纪念碑迷宫</p>
+  </div>
+</div>
+
 
 ## 屏幕截图！
 
 <p align="center">
-  <img src="media/2-1.jpeg" width="45%"/>
-  <img src="media/2-2.jpeg" width="45%" />
+  <img src="media/2-1.jpeg" width="30%"/>
+  <img src="media/2-2.jpeg" width="30%" />
+  <img src="media/1-1.jpeg" width="23.5%" />
 </p>
 
-**GeoMKY（Geometry Monkey）第一代**  
-一个基于 Androlua 的移动端一体化几何工具：在同一个 App 里完成 **交互式几何作图** 、**几何命题的随机模型验证** 与 **可编程绘图/动画**。
+
+
+
+<div style="display: flex; align-items: center; gap: 16px;">
+  <img src="media/gmk_0_tv.jpg" alt="纪念碑谷" width="255">
+  <div>
+    <h3>在电视机上运行</h3>
+    <p>神奇建筑与奇妙几何体相结合，配合神秘与清新的画面和宁静悠远的音乐，组建了一座奇幻的纪念碑迷宫</p>
+  </div>
+</div>
+
+## 我的探索
+
+
+<table>
+  <tr>
+    <td><img src="media/0-4.jpeg" width="380" alt=""></td>
+    <td valign="middle">
+      <img src="media/gmk_0_board.jpg" width="400" alt=""><br><br>
+      <img src="media/IMG_20261215_171359.jpg" width="400" alt="">
+    </td>
+  </tr>
+</table>
+
 
 ## 特性！
 
@@ -26,9 +60,9 @@
 
 完整的功能梳理、核心新意、优势分析、历史定位与源码导览见：
 
-**[doc/README.md](doc/README.md)**
+**[doc/exhibits.md](doc/exhibits.md)**
 
-## 后续版本
+## 我没有放弃！
 
-- GMK2（Flutter 重构，已弃用）
-- GMK3（Rust + egui/wgpu，基于复齐次坐标与射影视角的圆锥曲线几何环境）
+- [GMK2 -- Duo-Star/gmk2](https://github.com/Duo-Star/gmk2)（Flutter 重构，已弃用） 
+- [GMK3 -- Duo-Star/gmk3](https://github.com/Duo-Star/gmk3)（Rust + egui/wgpu，基于复齐次坐标与射影视角的圆锥曲线几何环境）
